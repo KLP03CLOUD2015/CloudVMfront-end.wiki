@@ -7,6 +7,5 @@ Front end menyediakan tampilan antar muka untuk:
 * manajemen instances untuk setiap pengguna (start/stop/pause*, tambah baru, hapus, sesuaikan dengan API yang disediakan)
 * menampilkan tabel instances untuk setiap pengguna. isi tabel kira2: Nama VM, UUID VM, tipe instance-nya, DNS*, dan IP*
 * jangan lupa error handling untuk setiap inputan yang ada
-* (*) berarti masih opsional 
 
 * Tester: melakukan uji coba terhadap antar muka yang tersedia. Kalau bisa pake framework testing automation misalnya Selenium.
