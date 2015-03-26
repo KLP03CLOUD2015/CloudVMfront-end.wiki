@@ -9,3 +9,5 @@ Front end menyediakan tampilan antar muka untuk:
 * jangan lupa error handling untuk setiap inputan yang ada
 
 * Tester: melakukan uji coba terhadap antar muka yang tersedia. Kalau bisa pake framework testing automation misalnya Selenium.
+
+# (Ajeng)
