@@ -10,4 +10,5 @@ Front end menyediakan tampilan antar muka untuk:
 
 * Tester: melakukan uji coba terhadap antar muka yang tersedia. Kalau bisa pake framework testing automation misalnya Selenium.
 
-* Front end : Ajeng
+* Front end: Ajeng
+* Tester:
